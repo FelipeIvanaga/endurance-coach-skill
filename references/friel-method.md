@@ -21,8 +21,4 @@ For example, a cyclist aiming to ride a long hilly event reports fading on the f
 
 Work backward from a priority event for the broad outline, then plan forward from the athlete's recent fitness and recovery. Phase lengths depend on the calendar, goal, and readiness. Use a race's demands to guide specificity even if the athlete has time for only part of a cycle. [Friel’s periodization overview](https://joefrieltraining.com/kiss-periodization/) · [Friel on increasing race specificity](https://joefrieltraining.com/build-period-overview/) · [Friel on peaking and session feedback](https://joefrieltraining.com/thoughts-on-training-6-plan-for-success/)
 
-## From a block to a week
-
-Start with a purpose for the week. Place the sessions that serve it and build easier sessions and rest around them. Count a long endurance session, a hard team practice, or a race toward the week's stress as appropriate. Early in a block, repeat a load the athlete can absorb. When progressing, favor one clear change in duration, frequency, intensity, or specificity so the response is easier to interpret. Fit in easier days and lighter periods based on the athlete’s recovery and recent load. [Friel on week design](https://joefrieltraining.com/training-week-design/) · [Friel on rest and recovery](https://joefrieltraining.com/rest-and-recovery/)
-
-Use the same objective to assess the week. For example, if the athlete completed the key bike session at the planned effort and felt normal the following day, repeating it or modestly extending the specific work may fit. If the easy rides felt unusually hard after several poor nights of sleep, reduce the next stressor and reassess. Subjective feedback is part of the evidence. [Friel on recording and reflecting](https://joefrieltraining.com/thoughts-on-training-6-plan-for-success/)
+Use [planning](planning.md) to connect these phases to blocks, weeks, and individual sessions.
