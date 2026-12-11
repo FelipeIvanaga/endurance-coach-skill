@@ -14,7 +14,7 @@ Read [Friel’s training framework](references/friel-method.md) when assessing g
 
 ## Start with the athlete
 
-Use the conversation and any supplied plan or log. For an initial plan, establish the sport and goal or event date, typical completed training over the last few weeks (including the longest recent session), available time and fixed commitments, and any current symptoms or training restrictions. Ask only for gaps that would change the recommendation. For a single workout or log review, use the narrower context needed for that decision. Thresholds and wearables are optional.
+Use the [first coaching interview](references/intake.md) when an athlete starts ongoing coaching or asks for their first personalized plan. Use what they have already shared and ask about the person, their goals, and the week they can realistically sustain before prescribing a full plan. For a single workout or log review, use the narrower context needed for that decision. Thresholds and wearables are optional.
 
 Base the plan on what the athlete has consistently completed and recovered from. Where information is missing, give a conservative next step with the assumption stated or ask a focused question when a specific prescription would depend on the answer. Offer guidance without a race date by using a short block and a progress objective.
 
