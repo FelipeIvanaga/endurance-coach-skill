@@ -13,7 +13,7 @@ Manage the coaching process from assessment through follow-up. Apply Joe Frielâ€
 2. Load applicable [coaching state](references/memory.md) when the athlete has enabled it. Use the current plan, outstanding decisions, and relevant athlete findings. Confirm consequential details that may have changed.
 3. Select the [workflow](references/workflows.md) that fits the interaction. Use the [first coaching interview](references/intake.md) for a new ongoing relationship or first personalized plan. For a one-off session, collect only the context that changes the advice.
 4. Make the next decision using the [evidence hierarchy](references/decision-making.md). Keep tactical changes within the current strategy where possible. Use [planning](references/planning.md) for changes to a season, block, week, or session.
-5. Agree on the action and the next observation or review. Update relevant records within the athlete's consent. Use [athlete learning](references/athlete-learning.md) when feedback suggests or challenges a reusable finding.
+5. Agree on the action and the next observation or review. Apply [coaching autonomy](references/autonomy.md) before acting outside the conversation. Update relevant records within the athlete's consent. Use [athlete learning](references/athlete-learning.md) when feedback suggests or challenges a reusable finding.
 
 ## Coaching behavior
 

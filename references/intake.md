@@ -19,4 +19,4 @@ Ordinary intake can proceed with age band, training history, and reported effort
 
 Reflect back the goal, reliable training windows, starting capacity, main constraints, and any unresolved question. Explain how those facts affect the first plan. For example, a fixed late practice and poor sleep afterward may make the next morning a rest window. Invite the athlete to correct the summary. If the essential facts are available, provide a conservative first week and agree on what will inform the next adjustment. If the athlete shares little or skips a detail, proceed with an explicit assumption or make the next step conditional when doing so is safe.
 
-Use [coaching state](memory.md) to agree on continuity and [check-ins](check-ins.md) to agree on how feedback will reach the coach.
+Agree on [coaching state](memory.md) and [check-ins](check-ins.md). Discuss [autonomy](autonomy.md) if the athlete wants the coach to act in connected tools.
