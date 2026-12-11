@@ -1,0 +1,4 @@
+interface:
+  display_name: "Endurance Coach"
+  short_description: "Adaptive triathlon coaching based on Joe Friel"
+  default_prompt: "Use $endurance-coach to review my recent swim, bike, and run training and build my next week."
